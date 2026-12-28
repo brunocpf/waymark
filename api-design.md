@@ -2,7 +2,7 @@
 
 Quests, unlocks and milestones that react to your game. Free, MIT, for Unity 2021.3 and newer. "Waymark" is a working name.
 
-**Status:** the rules are built and tested: facts, unlocks, quests and milestones, in [unity/Runtime](unity/Runtime/BrunoCPF.Waymark). Still to come: the R3 part and Unity authoring. Three [example games](design/Examples) compile against the package.
+**Status:** the rules are built and tested: facts, unlocks, quests and milestones, in [unity/Runtime](unity/Runtime/BrunoCPF.Waymark). The R3 part and Inspector authoring are built too. Still to come: samples. Three [example games](design/Examples) compile against the package.
 
 ## The idea
 
@@ -107,6 +107,8 @@ R3 is optional, in its own assembly, set up as in Modifiable Property 0.6.0.
 unlocks.Observe("map").Subscribe(state => mapButton.SetEnabled(state.IsUsable));
 ```
 
+`Observe` gives the current state at once, then each new one. There's one for features, quests, milestones and flags, and `facts.Changes()` for everything.
+
 Without R3, the same information comes from the `Changed` events and `GameFacts.Settled`.
 
 ## Saving
@@ -120,11 +122,10 @@ Each part has `Capture()`, which returns plain data, and takes that data back in
 
 ## Authoring in the Inspector
 
-*A sketch: this part isn't in the compiled draft.*
-
-- `QuestAsset`, `FeatureSetAsset` and `MilestoneAsset`, which games can subclass to add their own fields.
-- A game adds a goal type by writing one serializable class with a `Build` method. It then appears in the Inspector's "Add goal" menu.
-- A content check lists every problem: duplicate ids, missing quests, loops.
+- `QuestAsset` and `MilestoneAsset`, listed in a `QuestSetAsset` and a `MilestoneSetAsset`, and `FeatureSetAsset` for all the features. Games can subclass each to add their own fields; a built quest's `Data` is its asset.
+- A game adds a goal, condition, number or reward by writing one serializable class with a `Build` method. It then appears in the Inspector's menus.
+- Unity shares nodes between a duplicated list entry and its original. The editor gives the copy its own.
+- Each asset lists its problems as you edit. `Check()` on a set lists them all: missing parts, duplicate ids, missing quests, and loops when a rule asks for it.
 
 ## Not in the first version
 
@@ -141,5 +142,5 @@ Ready-made quest UI (a sample shows a simple log), a visual graph editor, networ
 
 1. Facts and unlocks, with tests. **Done.**
 2. Quests and milestones, with tests. **Done.**
-3. The R3 part, Unity authoring, docs and two samples.
+3. The R3 part and Inspector authoring. **Done.** Then docs and two samples.
 4. Use it in a full game, then the first release.

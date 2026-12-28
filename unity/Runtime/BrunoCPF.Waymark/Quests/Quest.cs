@@ -114,7 +114,7 @@ namespace BrunoCPF.Waymark.Quests
             Needed = needed ?? Goals.Count;
             if (Needed < 1 || Needed > Goals.Count)
             {
-                throw new ArgumentOutOfRangeException(nameof(needed), needed, $"The step {id} has {Goals.Count} goals.");
+                throw new ArgumentOutOfRangeException(nameof(needed), needed, $"The step {id} can't need {needed} of its {Goals.Count}.");
             }
         }
 

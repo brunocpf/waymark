@@ -1,0 +1,31 @@
+{
+  "name": "BrunoCPF.Waymark.R3",
+  "rootNamespace": "BrunoCPF.Waymark.Reactive",
+  "references": [
+    "BrunoCPF.Waymark"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "R3.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "WAYMARK_R3 || WAYMARK_R3_PACKAGE"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.cysharp.r3",
+      "expression": "1.0.0",
+      "define": "WAYMARK_R3_PACKAGE"
+    },
+    {
+      "name": "org.nuget.r3",
+      "expression": "1.0.0",
+      "define": "WAYMARK_R3_PACKAGE"
+    }
+  ],
+  "noEngineReferences": true
+}

@@ -1,0 +1,19 @@
+{
+  "name": "BrunoCPF.Waymark.Editor",
+  "rootNamespace": "BrunoCPF.Waymark.Editor",
+  "references": [
+    "BrunoCPF.Waymark",
+    "BrunoCPF.Waymark.Authoring"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

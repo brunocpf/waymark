@@ -1,0 +1,16 @@
+{
+  "name": "BrunoCPF.Waymark.Authoring",
+  "rootNamespace": "BrunoCPF.Waymark.Authoring",
+  "references": [
+    "BrunoCPF.Waymark"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

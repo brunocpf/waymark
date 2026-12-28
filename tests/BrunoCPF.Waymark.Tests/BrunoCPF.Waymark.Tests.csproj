@@ -16,6 +16,7 @@
 
   <ItemGroup>
     <ProjectReference Include="../../src/BrunoCPF.Waymark/BrunoCPF.Waymark.csproj" />
+    <ProjectReference Include="../../src/BrunoCPF.Waymark.R3/BrunoCPF.Waymark.R3.csproj" />
   </ItemGroup>
 
 </Project>
