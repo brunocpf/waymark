@@ -1,0 +1,11 @@
+{
+  "name": "dev.bruno-fernandes.waymark",
+  "version": "0.1.0",
+  "displayName": "Waymark",
+  "description": "Quests, unlocks and milestones that react to your game. Report what happened, and goals, features and UI stay in sync. No dependencies.",
+  "unity": "2021.3",
+  "keywords": ["quests", "unlocks", "achievements", "progression", "flags", "rpg"],
+  "author": { "name": "Bruno Fernandes", "url": "https://github.com/brunocpf" },
+  "license": "MIT",
+  "dependencies": {}
+}
