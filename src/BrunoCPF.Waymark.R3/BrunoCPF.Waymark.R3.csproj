@@ -1,15 +1,9 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
-  <!-- Compiles the same source Unity does, at the C# version Unity 2021.3 and Unity 6 support. -->
   <PropertyGroup>
-    <TargetFramework>netstandard2.1</TargetFramework>
-    <LangVersion>9.0</LangVersion>
-    <Nullable>enable</Nullable>
-    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
-    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <GenerateDocumentationFile>true</GenerateDocumentationFile>
-    <NoWarn>$(NoWarn);CS1591</NoWarn>
-    <IsPackable>false</IsPackable>
+    <PackageId>BrunoCPF.Waymark.R3</PackageId>
+    <Description>R3 streams for Waymark, the quest, unlock and achievement system: observe facts, quests, unlocks and milestones.</Description>
+    <PackageTags>quest;quest-system;unlocks;achievements;milestones;reactive;r3;gamedev;unity;godot</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>

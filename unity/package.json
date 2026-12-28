@@ -9,6 +9,7 @@
   "license": "MIT",
   "repository": { "type": "git", "url": "https://github.com/brunocpf/waymark.git", "directory": "unity" },
   "documentationUrl": "https://github.com/brunocpf/waymark#readme",
+  "changelogUrl": "https://github.com/brunocpf/waymark/blob/main/unity/CHANGELOG.md",
   "licensesUrl": "https://github.com/brunocpf/waymark/blob/main/LICENSE",
   "dependencies": {},
   "samples": [

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BrunoCPF.Waymark.R3/BrunoCPF.Waymark.R3.csproj" />
+    <Project Path="src/BrunoCPF.Waymark/BrunoCPF.Waymark.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="design/Examples/Examples.csproj" />
+    <Project Path="tests/BrunoCPF.Waymark.Tests/BrunoCPF.Waymark.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,34 @@
+<Project>
+
+  <!--
+    Shared settings for the two .NET packages. The projects own no source: each compiles the matching
+    Unity assembly's folder under unity/Runtime, at the C# version Unity 2021.3 and Unity 6 support.
+  -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- CS1591: a public member without documentation. -->
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <!-- The release workflow takes the version from the tag; keep this one equal to unity/package.json. -->
+  <PropertyGroup>
+    <Version>0.1.0</Version>
+    <Authors>Bruno Fernandes</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/brunocpf/waymark</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageProjectUrl>https://github.com/brunocpf/waymark</PackageProjectUrl>
+    <PackageReleaseNotes>https://github.com/brunocpf/waymark/blob/main/unity/CHANGELOG.md</PackageReleaseNotes>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+</Project>

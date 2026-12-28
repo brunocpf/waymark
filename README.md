@@ -2,7 +2,7 @@
 
 Waymark is a free, open-source Unity package for quests, feature unlocks and milestones (achievements with tiers). Your game reports what happened, and goals, rewards, unlocked features and UI stay in sync. The rules are plain C#, so they also run outside Unity.
 
-> **In development.** The rules below work and are tested, but there's no release yet, and names may still change.
+> **Early release.** The rules below work and are tested, but names may still change before 1.0.
 
 ```csharp
 var facts = new GameFacts();
@@ -21,9 +21,9 @@ facts.Set("winged-boots");   // the button turns on
 - **Edit in the Inspector or in code.** Quests, unlocks and milestones can be assets, and your own goals and rewards join the menus.
 - **No dependencies.** The rules are plain C# that never touches the engine. [R3](https://github.com/Cysharp/R3) support is optional.
 
-![A quest in the Inspector, with goals, a reward and conditions chosen from menus](docs/inspector.png)
+![A quest in the Inspector, with goals, a reward and conditions chosen from menus](https://raw.githubusercontent.com/brunocpf/waymark/main/docs/inspector.png)
 
-[api-design.md](api-design.md) explains how each part works.
+[api-design.md](https://github.com/brunocpf/waymark/blob/main/api-design.md) explains how each part works.
 
 ## Install in Unity
 
@@ -35,17 +35,26 @@ https://github.com/brunocpf/waymark.git?path=unity
 
 It's tested in Unity 6000.7 and the Unity 7 beta. The package says 2021.3 or newer, but older versions are untested.
 
+## Install in Godot or plain .NET
+
+```bash
+dotnet add package BrunoCPF.Waymark
+dotnet add package BrunoCPF.Waymark.R3   # optional: R3 streams
+```
+
+The Inspector editing is only in the Unity package.
+
 ## Samples
 
 Import them from Waymark's page in the Package Manager, under **Samples**.
 
 **Quest Log:** a story quest that leads to the next, a repeatable quest with a reward to claim, and saving. The quests are assets.
 
-![Quest log sample in Unity: two active quests with progress, a notice board and finished quests](docs/quest-log.png)
+![Quest log sample in Unity: two active quests with progress, a notice board and finished quests](https://raw.githubusercontent.com/brunocpf/waymark/main/docs/quest-log.png)
 
 **Unlocks and Milestones:** a small mining game with no quests. Buttons unlock as you play and say why they're disabled, and milestones have tiers to claim.
 
-![Unlock and achievement sample in Unity: buttons with reasons and milestones with progress bars](docs/unlocks-and-milestones.png)
+![Unlock and achievement sample in Unity: buttons with reasons and milestones with progress bars](https://raw.githubusercontent.com/brunocpf/waymark/main/docs/unlocks-and-milestones.png)
 
 ## Create quests in the Inspector
 
@@ -87,7 +96,7 @@ This part turns itself on when R3 is installed as a package (`org.nuget.r3` or `
 ## Development
 
 ```bash
-dotnet test tests/BrunoCPF.Waymark.Tests
+dotnet test BrunoCPF.Waymark.slnx
 ```
 
 ## Related packages
@@ -97,4 +106,4 @@ dotnet test tests/BrunoCPF.Waymark.Tests
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/brunocpf/waymark/blob/main/LICENSE)
