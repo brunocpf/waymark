@@ -1,0 +1,17 @@
+{
+  "name": "BrunoCPF.Waymark.Samples.QuestLog",
+  "rootNamespace": "BrunoCPF.Waymark.Samples.QuestLog",
+  "references": [
+    "BrunoCPF.Waymark",
+    "BrunoCPF.Waymark.Authoring"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,6 +1,6 @@
-# Waymark
+# Waymark: a quest, unlock and achievement system for Unity
 
-Quests, unlocks and milestones that react to your game. Report what happened, and goals, features and UI stay in sync.
+Waymark is a free, open-source Unity package for quests, feature unlocks and milestones (achievements with tiers). Your game reports what happened, and goals, rewards, unlocked features and UI stay in sync. The rules are plain C#, so they also run outside Unity.
 
 > **In development.** The rules below work and are tested, but there's no release yet, and names may still change.
 
@@ -25,7 +25,7 @@ facts.Set("winged-boots");   // the button turns on
 
 [api-design.md](api-design.md) explains how each part works.
 
-## Try it
+## Install in Unity
 
 In Unity's Package Manager, choose **Add package from git URL**:
 
@@ -35,7 +35,19 @@ https://github.com/brunocpf/waymark.git?path=unity
 
 It's tested in Unity 6000.7 and the Unity 7 beta. The package says 2021.3 or newer, but older versions are untested.
 
-## In the Inspector
+## Samples
+
+Import them from Waymark's page in the Package Manager, under **Samples**.
+
+**Quest Log:** a story quest that leads to the next, a repeatable quest with a reward to claim, and saving. The quests are assets.
+
+![Quest log sample in Unity: two active quests with progress, a notice board and finished quests](docs/quest-log.png)
+
+**Unlocks and Milestones:** a small mining game with no quests. Buttons unlock as you play and say why they're disabled, and milestones have tiers to claim.
+
+![Unlock and achievement sample in Unity: buttons with reasons and milestones with progress bars](docs/unlocks-and-milestones.png)
+
+## Create quests in the Inspector
 
 1. Create quests with **Create > Waymark > Quest**, and list them in a **Quest Set**.
 2. Build the journal from it:
@@ -62,7 +74,7 @@ public class TalkGoal : GoalNode
 }
 ```
 
-## With R3
+## Reactive UI with R3
 
 ```csharp
 using BrunoCPF.Waymark.Reactive;
@@ -72,15 +84,16 @@ unlocks.Observe("map").Subscribe(state => mapButton.SetEnabled(state.IsUsable));
 
 This part turns itself on when R3 is installed as a package (`org.nuget.r3` or `com.cysharp.r3`). If you install R3 with NuGetForUnity, add `WAYMARK_R3` to your project's scripting define symbols.
 
-## Still to come
-
-Samples, then the first release.
-
 ## Development
 
 ```bash
 dotnet test tests/BrunoCPF.Waymark.Tests
 ```
+
+## Related packages
+
+- [Modifiable Property](https://github.com/brunocpf/modifiable-property): stats with modifiers, filters and bounds, for Unity, Godot and .NET.
+- [Glint](https://github.com/brunocpf/glint): animation for Unity UI Toolkit.
 
 ## License
 

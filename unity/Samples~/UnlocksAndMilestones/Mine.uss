@@ -1,0 +1,114 @@
+.screen {
+    flex-grow: 1;
+    flex-direction: row;
+    background-color: rgb(24, 27, 33);
+    color: rgb(226, 228, 233);
+    font-size: 18px;
+}
+
+.side {
+    width: 380px;
+    flex-shrink: 0;
+    padding: 32px;
+    background-color: rgb(32, 36, 44);
+}
+
+.log {
+    flex-grow: 1;
+    padding: 32px;
+}
+
+.heading {
+    margin: 0 0 12px 0;
+    padding: 0;
+    font-size: 24px;
+    -unity-font-style: bold;
+}
+
+.button {
+    margin: 0 0 10px 0;
+    padding: 10px 16px;
+    border-width: 0;
+    border-radius: 6px;
+    background-color: rgb(58, 66, 82);
+    color: rgb(236, 238, 242);
+    font-size: 18px;
+    transition-property: background-color;
+    transition-duration: 0.12s;
+}
+
+.button:hover,
+.button:focus {
+    background-color: rgb(78, 90, 114);
+}
+
+.button:active {
+    background-color: rgb(48, 55, 69);
+}
+
+.button:disabled {
+    background-color: rgb(42, 47, 57);
+    color: rgb(150, 156, 168);
+    opacity: 1;
+}
+
+.stats {
+    margin: 0 0 20px 0;
+    padding: 0;
+    font-size: 20px;
+    color: rgb(240, 196, 110);
+}
+
+.milestone {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 12px;
+    padding: 18px 20px;
+    border-radius: 8px;
+    background-color: rgb(38, 43, 53);
+}
+
+.milestone > .button {
+    margin: 0 0 0 20px;
+}
+
+.milestone__body {
+    flex-grow: 1;
+}
+
+.milestone__top {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.milestone__title,
+.milestone__count {
+    margin: 0;
+    padding: 0;
+}
+
+.milestone__title {
+    font-size: 20px;
+    -unity-font-style: bold;
+}
+
+.track {
+    height: 8px;
+    border-radius: 4px;
+    overflow: hidden;
+    background-color: rgb(24, 27, 33);
+}
+
+.track__fill {
+    height: 100%;
+    width: 0;
+    border-radius: 4px;
+    background-color: rgb(240, 196, 110);
+    transition-property: width;
+    transition-duration: 0.2s;
+}
+
+.milestone--done .track__fill {
+    background-color: rgb(132, 200, 146);
+}

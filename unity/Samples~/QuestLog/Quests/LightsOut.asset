@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a44bafc707f0f41db8c8570520b0e4d7, type: 3}
+  m_Name: LightsOut
+  m_EditorClassIdentifier: BrunoCPF.Waymark.Samples.QuestLog::BrunoCPF.Waymark.Samples.QuestLog.StoryQuestAsset
+  _id: lights-out
+  _category: story
+  _steps:
+  - _id: ask
+    _goals:
+    - rid: 5520649635170091012
+    _needed: 0
+  - _id: gather
+    _goals:
+    - rid: 5520649635170091013
+    - rid: 5520649635170091014
+    _needed: 0
+  - _id: return
+    _goals:
+    - rid: 5520649635170091015
+    _needed: 0
+  _reward:
+    rid: 5520649635170091016
+  _rewardTiming: 0
+  _next:
+  - _quest: {fileID: 11400000, guid: bcd8dbd2eab40499f9285c7dbde0a58b, type: 2}
+    _when:
+      rid: -2
+  _offeredWhen:
+    rid: -2
+  _closedWhen:
+    rid: -2
+  _repeatable: 0
+  _title: Lights out
+  _texts:
+  - _story: The inn is dark tonight. Ask the innkeeper why.
+    _goals:
+    - Talk to the innkeeper
+  - _story: Slimes carried the candles off. Get some back.
+    _goals:
+    - Find candles
+    - Defeat slimes
+  - _story: Bring the candles back to the inn.
+    _goals:
+    - Talk to the innkeeper
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 5520649635170091012
+      type: {class: TalkGoal, ns: BrunoCPF.Waymark.Samples.QuestLog, asm: BrunoCPF.Waymark.Samples.QuestLog}
+      data:
+        _who: innkeeper
+    - rid: 5520649635170091013
+      type: {class: CountGoal, ns: BrunoCPF.Waymark.Authoring, asm: BrunoCPF.Waymark.Authoring}
+      data:
+        _total: found/candle
+        _target: 3
+    - rid: 5520649635170091014
+      type: {class: CountGoal, ns: BrunoCPF.Waymark.Authoring, asm: BrunoCPF.Waymark.Authoring}
+      data:
+        _total: defeated/slime
+        _target: 2
+    - rid: 5520649635170091015
+      type: {class: TalkGoal, ns: BrunoCPF.Waymark.Samples.QuestLog, asm: BrunoCPF.Waymark.Samples.QuestLog}
+      data:
+        _who: innkeeper
+    - rid: 5520649635170091016
+      type: {class: GoldReward, ns: BrunoCPF.Waymark.Samples.QuestLog, asm: BrunoCPF.Waymark.Samples.QuestLog}
+      data:
+        _amount: 50

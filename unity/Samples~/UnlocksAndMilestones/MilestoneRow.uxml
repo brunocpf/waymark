@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="milestone">
+        <ui:VisualElement class="milestone__body">
+            <ui:VisualElement class="milestone__top">
+                <ui:Label name="title" class="milestone__title" />
+                <ui:Label name="count" class="milestone__count" />
+            </ui:VisualElement>
+            <ui:VisualElement class="track">
+                <ui:VisualElement name="fill" class="track__fill" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Button name="claim" text="Claim" class="button" />
+    </ui:VisualElement>
+</ui:UXML>

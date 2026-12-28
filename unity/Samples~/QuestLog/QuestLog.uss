@@ -1,0 +1,143 @@
+.screen {
+    flex-grow: 1;
+    flex-direction: row;
+    background-color: rgb(24, 27, 33);
+    color: rgb(226, 228, 233);
+    font-size: 18px;
+}
+
+.side {
+    width: 380px;
+    flex-shrink: 0;
+    padding: 32px;
+    background-color: rgb(32, 36, 44);
+}
+
+.log {
+    flex-grow: 1;
+    padding: 32px;
+}
+
+.spacer {
+    flex-grow: 1;
+}
+
+.row {
+    flex-direction: row;
+    margin-right: -6px;
+}
+
+.heading {
+    margin: 0 0 12px 0;
+    padding: 0;
+    font-size: 24px;
+    -unity-font-style: bold;
+}
+
+.heading--next {
+    margin-top: 28px;
+}
+
+.message {
+    margin: 20px 0 0 0;
+    padding: 0;
+    white-space: normal;
+    color: rgb(240, 196, 110);
+}
+
+.gold {
+    margin: 0 0 12px 0;
+    padding: 0;
+    font-size: 24px;
+}
+
+.empty,
+.finished {
+    margin: 0 0 6px 0;
+    padding: 0;
+    color: rgb(150, 156, 168);
+}
+
+.button {
+    margin: 0 0 10px 0;
+    padding: 10px 16px;
+    border-width: 0;
+    border-radius: 6px;
+    background-color: rgb(58, 66, 82);
+    color: rgb(236, 238, 242);
+    font-size: 18px;
+    transition-property: background-color;
+    transition-duration: 0.12s;
+}
+
+.button:hover,
+.button:focus {
+    background-color: rgb(78, 90, 114);
+}
+
+.button:active {
+    background-color: rgb(48, 55, 69);
+}
+
+.button--small {
+    flex-grow: 1;
+    margin: 0 6px 0 0;
+    padding: 8px 6px;
+    font-size: 16px;
+}
+
+.card {
+    margin-bottom: 12px;
+    padding: 18px 20px;
+    border-radius: 8px;
+    background-color: rgb(38, 43, 53);
+}
+
+.card__title {
+    margin: 0 0 6px 0;
+    padding: 0;
+    font-size: 20px;
+    -unity-font-style: bold;
+}
+
+.card__story {
+    margin: 0 0 12px 0;
+    padding: 0;
+    white-space: normal;
+    color: rgb(182, 187, 198);
+}
+
+.card > .button {
+    align-self: flex-start;
+    margin-bottom: 0;
+}
+
+.goal {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 4px;
+}
+
+.goal__text,
+.goal__count {
+    margin: 0;
+    padding: 0;
+}
+
+.goal--met {
+    color: rgb(132, 200, 146);
+}
+
+.notice {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    padding: 10px 10px 10px 20px;
+    border-radius: 8px;
+    background-color: rgb(38, 43, 53);
+}
+
+.notice > .button {
+    margin: 0;
+}

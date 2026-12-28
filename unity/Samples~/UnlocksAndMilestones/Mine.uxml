@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Mine.uss" />
+    <ui:VisualElement class="screen">
+        <ui:VisualElement class="side">
+            <ui:Label text="The mine" class="heading" />
+            <ui:Label name="stats" class="stats" />
+            <ui:Button name="dig" text="Dig" class="button" />
+            <ui:Button name="rest" text="Rest" class="button" />
+            <ui:Button name="sell" text="Sell the ore" class="button" />
+            <ui:Button name="buy-drill" text="Buy a drill" class="button" />
+        </ui:VisualElement>
+        <ui:ScrollView class="log">
+            <ui:Label text="Milestones" class="heading" />
+            <ui:VisualElement name="milestones" />
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

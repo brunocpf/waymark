@@ -2,10 +2,25 @@
   "name": "dev.bruno-fernandes.waymark",
   "version": "0.1.0",
   "displayName": "Waymark",
-  "description": "Quests, unlocks and milestones that react to your game. Report what happened, and goals, features and UI stay in sync. No dependencies, with optional R3 support.",
+  "description": "A quest, unlock and achievement system. Report what happened in your game, and goals, rewards, unlocked features and UI stay in sync. Edit quests in the Inspector or in code. No dependencies, with optional R3 support.",
   "unity": "2021.3",
-  "keywords": ["quests", "unlocks", "achievements", "progression", "flags", "rpg"],
+  "keywords": ["quest", "quest-system", "quest-log", "unlocks", "achievements", "achievement-system", "milestones", "progression", "rewards", "flags", "rpg"],
   "author": { "name": "Bruno Fernandes", "url": "https://github.com/brunocpf" },
   "license": "MIT",
-  "dependencies": {}
+  "repository": { "type": "git", "url": "https://github.com/brunocpf/waymark.git", "directory": "unity" },
+  "documentationUrl": "https://github.com/brunocpf/waymark#readme",
+  "licensesUrl": "https://github.com/brunocpf/waymark/blob/main/LICENSE",
+  "dependencies": {},
+  "samples": [
+    {
+      "displayName": "Quest Log",
+      "description": "Quests made in the Inspector: a story that leads on, a repeatable quest to claim, and saving.",
+      "path": "Samples~/QuestLog"
+    },
+    {
+      "displayName": "Unlocks and Milestones",
+      "description": "A small mining game, all in code: buttons that unlock and say why they're disabled, and milestones to claim.",
+      "path": "Samples~/UnlocksAndMilestones"
+    }
+  ]
 }

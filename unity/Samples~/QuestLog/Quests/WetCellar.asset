@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a44bafc707f0f41db8c8570520b0e4d7, type: 3}
+  m_Name: WetCellar
+  m_EditorClassIdentifier: BrunoCPF.Waymark.Samples.QuestLog::BrunoCPF.Waymark.Samples.QuestLog.StoryQuestAsset
+  _id: wet-cellar
+  _category: story
+  _steps:
+  - _id: clear
+    _goals:
+    - rid: 5520649635170091010
+    _needed: 0
+  _reward:
+    rid: 5520649635170091011
+  _rewardTiming: 0
+  _next: []
+  _offeredWhen:
+    rid: -2
+  _closedWhen:
+    rid: -2
+  _repeatable: 0
+  _title: The wet cellar
+  _texts:
+  - _story: With the candles lit, something is moving under the inn.
+    _goals:
+    - Defeat slimes in the cellar
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 5520649635170091010
+      type: {class: CountGoal, ns: BrunoCPF.Waymark.Authoring, asm: BrunoCPF.Waymark.Authoring}
+      data:
+        _total: defeated/slime
+        _target: 5
+    - rid: 5520649635170091011
+      type: {class: GoldReward, ns: BrunoCPF.Waymark.Samples.QuestLog, asm: BrunoCPF.Waymark.Samples.QuestLog}
+      data:
+        _amount: 100

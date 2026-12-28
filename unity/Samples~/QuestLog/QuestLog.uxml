@@ -1,0 +1,27 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="QuestLog.uss" />
+    <ui:VisualElement class="screen">
+        <ui:VisualElement class="side">
+            <ui:Label text="The village" class="heading" />
+            <ui:Button name="talk" text="Talk to the innkeeper" class="button" />
+            <ui:Button name="defeat" text="Defeat a slime" class="button" />
+            <ui:Button name="find" text="Find a candle" class="button" />
+            <ui:Label name="message" class="message" />
+            <ui:VisualElement class="spacer" />
+            <ui:Label name="gold" class="gold" />
+            <ui:VisualElement class="row">
+                <ui:Button name="save" text="Save" class="button button--small" />
+                <ui:Button name="load" text="Load" class="button button--small" />
+                <ui:Button name="new-game" text="New game" class="button button--small" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:ScrollView class="log">
+            <ui:Label text="Quests" class="heading" />
+            <ui:VisualElement name="active" />
+            <ui:Label text="Notice board" class="heading heading--next" />
+            <ui:VisualElement name="board" />
+            <ui:Label text="Finished" class="heading heading--next" />
+            <ui:VisualElement name="finished" />
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

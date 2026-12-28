@@ -2,7 +2,7 @@
 
 Quests, unlocks and milestones that react to your game. Free, MIT, for Unity 2021.3 and newer. "Waymark" is a working name.
 
-**Status:** the rules are built and tested: facts, unlocks, quests and milestones, in [unity/Runtime](unity/Runtime/BrunoCPF.Waymark). The R3 part and Inspector authoring are built too. Still to come: samples. Three [example games](design/Examples) compile against the package.
+**Status:** the rules are built and tested: facts, unlocks, quests and milestones, in [unity/Runtime](unity/Runtime/BrunoCPF.Waymark). The R3 part, Inspector authoring and [two samples](unity/Samples~) are built too. Three [example games](design/Examples) compile against the package.
 
 ## The idea
 
@@ -142,5 +142,5 @@ Ready-made quest UI (a sample shows a simple log), a visual graph editor, networ
 
 1. Facts and unlocks, with tests. **Done.**
 2. Quests and milestones, with tests. **Done.**
-3. The R3 part and Inspector authoring. **Done.** Then docs and two samples.
+3. The R3 part, Inspector authoring, docs and two samples. **Done.**
 4. Use it in a full game, then the first release.

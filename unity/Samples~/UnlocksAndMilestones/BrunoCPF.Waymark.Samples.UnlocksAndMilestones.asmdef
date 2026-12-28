@@ -1,0 +1,16 @@
+{
+  "name": "BrunoCPF.Waymark.Samples.UnlocksAndMilestones",
+  "rootNamespace": "BrunoCPF.Waymark.Samples.UnlocksAndMilestones",
+  "references": [
+    "BrunoCPF.Waymark"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
